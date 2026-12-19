@@ -46,8 +46,8 @@ export default function HomeContent() {
           <div className={styles.herotitle}>
             <p className={styles.herowelcome}>Welcome to</p>
             <div className={styles.herochurchname}>
-              <p className={styles.herochurchinitials}>PCA</p>
-              <p className={styles.herochurch}>Church</p>
+              {/* <p className={styles.herochurchinitials}>PCA</p> */}
+              <p className={styles.herochurch}>PCA Church</p>
             </div>
           </div>
           <div className={styles.herotimings}>
